@@ -1,0 +1,2933 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SYB Consultores | Desarrollo de Software, Automatización y Soporte TI</title>
+  <meta name="description" content="Soluciones tecnológicas integrales para tu empresa: software a medida, aplicaciones móviles, automatización de flujos, mantenimiento de equipos y soporte técnico N1, N2 y N3." />
+  <meta name="keywords" content="SYB Consultores, desarrollo de software a medida, soporte técnico TI, mantenimiento de computadores, formateo, automatización de procesos, aplicaciones móviles, infraestructura cloud" />
+  <meta name="author" content="SYB Consultores" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#09090B" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2309090B'/%3E%3Crect y='56' width='64' height='8' fill='%23DC2626'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='22' fill='%23FFFFFF'%3ESYB%3C/text%3E%3C/svg%3E" />
+
+  <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CO" />
+  <meta property="og:site_name" content="SYB Consultores" />
+  <meta property="og:url" content="https://rvsebastian.github.io/SYBCONSULTORES/" />
+  <meta property="og:title" content="SYB Consultores | Software a Medida, Automatización y Soporte TI" />
+  <meta property="og:description" content="Desarrollo de software a medida, automatización de flujos, mantenimiento de equipos de cómputo y soporte técnico N1, N2 y N3 para tu empresa." />
+  <meta property="og:image" content="https://rvsebastian.github.io/SYBCONSULTORES/assets/img/og-preview.jpg" />
+  <meta property="og:image:secure_url" content="https://rvsebastian.github.io/SYBCONSULTORES/assets/img/og-preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="SYB Consultores — Soluciones tecnológicas integrales" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SYB Consultores | Software a Medida, Automatización y Soporte TI" />
+  <meta name="twitter:description" content="Software a medida, automatización de procesos, mantenimiento de equipos y soporte técnico N1, N2 y N3." />
+  <meta name="twitter:image" content="https://rvsebastian.github.io/SYBCONSULTORES/assets/img/og-preview.jpg" />
+
+  <!-- Datos estructurados SEO (Schema.org) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "SYB Consultores",
+      "description": "Desarrollo de software a medida, aplicaciones móviles, automatización de procesos, mantenimiento de equipos de cómputo e infraestructura TI.",
+      "email": "contacto@sybconsultores.com",
+      "telephone": "+57 300 000 0000",
+      "areaServed": "CO",
+      "serviceType": [
+        "Desarrollo Web",
+        "Aplicaciones Móviles",
+        "Software a Medida",
+        "Automatización de Flujos",
+        "Mantenimiento y Formateo de Equipos",
+        "Soporte Técnico N1, N2 y N3"
+      ]
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-white: #ffffff;
+      --bg-soft: #f1f3f5;
+      --bg-black: #09090b;
+      --bg-graphite: #171923;
+      --border: #d0d5dd;
+      --border-strong: #98a2b3;
+      --border-dark: #2a2f3d;
+      --text-black: #09090b;
+      --text-gray: #344054;
+      --text-muted: #475467;
+
+      /* Acentos llamativos para botones e iconos */
+      --accent: #dc2626;
+      --accent-hover: #b91c1c;
+      --accent-cyan: #f87171;
+      --accent-green: #10b981;
+      --accent-soft: #fef2f2;
+
+      --radius-sm: 4px;
+      --radius-md: 6px;
+      --radius-lg: 8px;
+      --shadow-xs: 0 1px 2px rgba(9, 9, 11, 0.05);
+      --shadow-sm: 0 4px 12px rgba(9, 9, 11, 0.08);
+      --shadow-md: 0 10px 24px rgba(9, 9, 11, 0.12);
+      --container: 1180px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--text-black);
+      background: var(--bg-white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      letter-spacing: -0.025em;
+      margin: 0;
+      line-height: 1.14;
+      color: var(--text-black);
+    }
+
+    p { margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
+    img { display: block; max-width: 100%; }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* ================= BUTTONS ================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: 11px 20px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      transition: transform 180ms var(--ease), background 180ms var(--ease), border-color 180ms var(--ease), box-shadow 180ms var(--ease);
+      white-space: nowrap;
+    }
+    .btn:active { transform: translateY(1px); }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 4px 16px rgba(220, 38, 38, 0.32);
+    }
+    .btn-accent:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 22px rgba(220, 38, 38, 0.38);
+    }
+
+    .btn-black {
+      background: var(--bg-black);
+      color: #ffffff;
+    }
+    .btn-black:hover {
+      background: #27272a;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--text-black);
+      border-color: #d4d4d8;
+    }
+    .btn-outline:hover {
+      border-color: var(--text-black);
+      background: var(--bg-soft);
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost-white {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.32);
+    }
+    .btn-ghost-white:hover {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: #ffffff;
+    }
+
+    /* ================= NAVBAR ================= */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(9, 9, 11, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-dark);
+      transition: box-shadow 200ms ease;
+    }
+    .navbar.scrolled { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32); }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+    .brand-main {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.5rem;
+      letter-spacing: -0.04em;
+      color: #ffffff;
+    }
+    .brand-sub {
+      font-size: 0.62rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      color: #a1a1aa;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-links a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #d4d4d8;
+      padding: 8px 0;
+      position: relative;
+      transition: color 180ms ease;
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #ffffff;
+      font-weight: 600;
+    }
+    .nav-links a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+
+    .menu-toggle {
+      display: none;
+      background: var(--bg-graphite);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-sm);
+      width: 40px;
+      height: 40px;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+    }
+
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--border-dark);
+      background: var(--bg-black);
+      padding: 16px 24px 24px;
+    }
+    .mobile-drawer.open { display: block; }
+    .mobile-drawer ul {
+      list-style: none;
+      margin: 0 0 16px;
+      padding: 0;
+      display: grid;
+      gap: 6px;
+    }
+    .mobile-drawer a {
+      display: block;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      font-weight: 500;
+      color: #f4f4f5;
+    }
+    .mobile-drawer a:hover { background: var(--bg-graphite); }
+
+    /* ================= SCROLL PROGRESS & GEOMETRIC BACKGROUNDS ================= */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent) 0%, var(--accent-cyan) 100%);
+      transform-origin: left center;
+      transform: scaleX(0);
+      z-index: 999;
+      pointer-events: none;
+    }
+
+    .bg-dots {
+      background-image: radial-gradient(rgba(9, 9, 11, 0.11) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    .bg-grid {
+      background-image:
+        linear-gradient(to right, rgba(9, 9, 11, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(9, 9, 11, 0.035) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    .geo-section {
+      position: relative;
+      overflow: hidden;
+    }
+    .geo-circle {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .geo-circle-ring {
+      border: 1px solid rgba(220, 38, 38, 0.14);
+    }
+    .geo-circle-soft {
+      background: radial-gradient(circle, rgba(220, 38, 38, 0.07) 0%, transparent 70%);
+    }
+    .geo-section > .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      position: relative;
+      padding: 40px 0 0;
+      background-color: #ffffff;
+      background-image:
+        linear-gradient(to right, rgba(9, 9, 11, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(9, 9, 11, 0.035) 1px, transparent 1px);
+      background-size: 32px 32px;
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: end;
+    }
+
+    .hero-copy {
+      padding-bottom: 44px;
+      padding-top: 12px;
+    }
+
+    .hero-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 4.6vw, 3.65rem);
+      font-weight: 800;
+      color: var(--text-black);
+      margin-bottom: 10px;
+      letter-spacing: -0.03em;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.1rem, 1.75vw, 1.32rem);
+      font-weight: 700;
+      color: var(--text-black);
+      margin-bottom: 14px;
+    }
+
+    .hero-desc {
+      font-size: 0.98rem;
+      color: var(--text-gray);
+      max-width: 500px;
+      margin-bottom: 24px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    /* Barra de detalles tipo dev debajo del CTA */
+    .hero-dev-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+    .dev-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-black);
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: var(--radius-sm);
+    }
+    .dev-chip svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* Escenario derecho: PCs, portátiles, datos + personajes */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      min-height: 390px;
+    }
+    .hero-bg-devices {
+      position: absolute;
+      inset: 0 0 12px 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .hero-visual img.hero-team-img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 495px;
+      height: auto;
+      mix-blend-mode: multiply;
+      object-fit: contain;
+    }
+
+    .hero-float-card {
+      position: absolute;
+      z-index: 2;
+      border-radius: var(--radius-md);
+      font-family: 'JetBrains Mono', monospace;
+      box-shadow: var(--shadow-sm);
+      pointer-events: none;
+    }
+    .hero-float-terminal {
+      top: 10px;
+      left: -6px;
+      background: var(--bg-graphite);
+      color: #f4f4f5;
+      border: 1px solid var(--border-dark);
+      padding: 10px 13px;
+      font-size: 0.69rem;
+      line-height: 1.45;
+    }
+    .hero-float-terminal .t-head {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: #fca5a5;
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+    .hero-float-github {
+      top: 18px;
+      right: 0;
+      background: #ffffff;
+      color: var(--text-black);
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      font-size: 0.7rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .hero-float-github .gh-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-green);
+    }
+    .hero-float-metrics {
+      bottom: 22px;
+      right: -4px;
+      background: #ffffff;
+      color: var(--text-black);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 8px 12px;
+      font-size: 0.7rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .hero-float-metrics strong {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--text-black);
+    }
+    .hero-float-metrics span {
+      color: var(--text-muted);
+      font-size: 0.66rem;
+    }
+
+    @media (max-width: 780px) {
+      .hero-float-terminal,
+      .hero-float-github,
+      .hero-float-metrics {
+        display: none;
+      }
+      .hero-visual { min-height: auto; }
+    }
+
+    /* ================= TECH CAROUSEL ================= */
+    .tech-marquee-section {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-soft);
+    }
+    .tech-marquee-label {
+      text-align: center;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+    .marquee-viewport {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      -webkit-mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);
+      mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);
+    }
+    .marquee-track {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      width: max-content;
+      will-change: transform;
+    }
+    .marquee-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 16px;
+      border-radius: var(--radius-md);
+      color: var(--text-black);
+      font-weight: 700;
+      font-size: 0.9rem;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      transition: border-color 180ms ease, transform 180ms ease;
+      user-select: none;
+      flex-shrink: 0;
+    }
+    .marquee-item:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    /* ================= SECTIONS GENERAL ================= */
+    .section { padding: 56px 0; }
+    .section-soft {
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.73rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 2.5vw, 2.1rem);
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .section-desc {
+      color: var(--text-gray);
+      font-size: 0.95rem;
+      max-width: 540px;
+    }
+
+    /* ================= SERVICES (TEMATICA NEGRA DE CONTRASTE) ================= */
+    #servicios {
+      background: var(--bg-black);
+      color: #ffffff;
+      border-bottom: 1px solid var(--border-dark);
+    }
+    #servicios .section-kicker { color: #f87171; }
+    #servicios .section-title { color: #ffffff; }
+    #servicios .section-desc { color: #d4d4d8; }
+
+    .services-layout {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .service-card {
+      background: var(--bg-graphite);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 13px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+      transition: transform 180ms var(--ease), border-color 180ms ease, background 180ms ease;
+    }
+    .service-card:hover {
+      border-color: #52525b;
+      background: #1e2130;
+      transform: translateY(-1px);
+    }
+    .service-card.active {
+      border: 1.5px solid var(--accent);
+      background: #1e2130;
+    }
+    .service-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-black);
+      color: #ffffff;
+      border: 1px solid var(--border-dark);
+      border-bottom: 2px solid var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: background 180ms ease, border-color 180ms ease;
+    }
+    .service-card.active .service-icon,
+    .service-card:hover .service-icon {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+    .service-card h3 {
+      font-size: 0.86rem;
+      font-weight: 700;
+      line-height: 1.25;
+      color: #ffffff;
+    }
+
+    .service-detail-bar {
+      grid-column: 1 / -1;
+      background: var(--bg-graphite);
+      border: 1px solid var(--border-dark);
+      border-left: 3px solid var(--accent);
+      color: #ffffff;
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 0.86rem;
+    }
+    .service-detail-bar strong { color: #ffffff; }
+    .service-detail-bar span { color: #d4d4d8; }
+
+    /* ================= PROJECTS ================= */
+    .section-header-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+
+    .filter-pills {
+      display: inline-flex;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      padding: 4px;
+      border-radius: 9px;
+      gap: 4px;
+    }
+    .filter-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-gray);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 6px;
+      transition: background 180ms ease, color 180ms ease;
+    }
+    .filter-btn.active {
+      background: var(--bg-black);
+      color: #ffffff;
+    }
+
+    .projects-carousel-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .carousel-nav-btns {
+      display: inline-flex;
+      gap: 6px;
+    }
+    .carousel-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--text-black);
+      display: grid;
+      place-items: center;
+      transition: background 180ms ease, color 180ms ease, border-color 180ms ease, transform 180ms ease;
+    }
+    .carousel-btn:hover:not(:disabled) {
+      background: var(--bg-black);
+      color: #ffffff;
+      border-color: var(--bg-black);
+      transform: translateY(-1px);
+    }
+    .carousel-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    .projects-carousel-viewport {
+      position: relative;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      padding-bottom: 6px;
+    }
+    .projects-carousel-viewport::-webkit-scrollbar {
+      display: none;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: calc((100% - 40px) / 3);
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    @media (max-width: 1080px) {
+      .projects-grid {
+        grid-auto-columns: calc((100% - 20px) / 2);
+      }
+    }
+    @media (max-width: 720px) {
+      .projects-grid {
+        grid-auto-columns: 86%;
+        gap: 14px;
+      }
+      .project-thumb {
+        height: 184px;
+      }
+      .project-body {
+        padding: 16px;
+      }
+    }
+
+    .project-card {
+      scroll-snap-align: start;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-xs);
+      transition: transform 240ms var(--ease), box-shadow 240ms var(--ease), border-color 240ms ease;
+    }
+    .project-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent);
+    }
+    .project-card.hidden { display: none; }
+
+    .project-thumb {
+      position: relative;
+      background: var(--bg-graphite);
+      height: 222px;
+      flex-shrink: 0;
+      padding: 0;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+    .project-thumb > img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 450ms var(--ease);
+    }
+    .project-card:hover .project-thumb > img { transform: scale(1.03); }
+
+    .project-status-pill {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 3;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 3px 8px;
+      border-radius: var(--radius-sm);
+      background: rgba(9, 9, 11, 0.86);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(6px);
+    }
+    .project-status-pill.live {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    /* Browser frame preview para Automarcol */
+    .browser-preview {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      background: #ffffff;
+    }
+    .browser-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 12px;
+      background: #18181b;
+      color: #d4d4d8;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+    }
+    .browser-dots { display: flex; gap: 5px; }
+    .browser-dots span { width: 7px; height: 7px; border-radius: 50%; background: #52525b; }
+    .browser-dots span:first-child { background: #ef4444; }
+    .browser-dots span:nth-child(2) { background: #f59e0b; }
+    .browser-dots span:nth-child(3) { background: #10b981; }
+    .browser-stage {
+      position: relative;
+      flex: 1;
+      overflow: hidden;
+    }
+    .browser-stage img.stage-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .browser-brand-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(255, 255, 255, 0.94);
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-xs);
+    }
+    .browser-brand-badge img {
+      height: 20px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .project-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+    .project-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #fecaca;
+      padding: 2px 8px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 8px;
+    }
+    .project-body h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+    .project-desc {
+      font-size: 0.84rem;
+      color: var(--text-gray);
+      margin-bottom: 14px;
+      line-height: 1.48;
+    }
+    .project-metrics {
+      display: flex;
+      gap: 18px;
+      padding-top: 12px;
+      margin-bottom: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .pm-val {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--text-black);
+      line-height: 1.1;
+    }
+    .pm-lbl { font-size: 0.72rem; color: var(--text-muted); }
+    .project-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: none;
+      border: none;
+      padding: 0;
+    }
+    .project-link:hover { color: var(--accent-hover); }
+    .project-ext {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-black);
+      padding: 5px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      transition: border-color 180ms ease, background 180ms ease;
+    }
+    .project-ext:hover {
+      border-color: var(--text-black);
+      background: #ffffff;
+    }
+
+    /* ================= MARCAS TRABAJADAS CAROUSEL ================= */
+    .brands-marquee-wrap {
+      margin-top: 36px;
+      padding: 24px 20px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+    .brands-label {
+      text-align: center;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+    .brand-logo-card {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      min-width: 180px;
+      height: 60px;
+      padding: 10px 20px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      flex-shrink: 0;
+      transition: transform 180ms ease, border-color 180ms ease;
+    }
+    .brand-logo-card:hover {
+      transform: translateY(-1px);
+      border-color: var(--text-black);
+    }
+
+    /* ================= COBERTURA TI & AUTOMATIZACION (ANIMACION BIEN VISIBLE) ================= */
+    .coverage-section {
+      position: relative;
+      overflow: hidden;
+      background: var(--bg-black);
+      color: #ffffff;
+      padding: 84px 0;
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .coverage-bg-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.65;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .coverage-vignette {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(9, 9, 11, 0.72) 0%,
+        rgba(9, 9, 11, 0.28) 46%,
+        rgba(9, 9, 11, 0.76) 100%
+      );
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .coverage-inner {
+      position: relative;
+      z-index: 2;
+    }
+
+    .coverage-top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 42px;
+    }
+    .coverage-top h2 {
+      color: #ffffff;
+      font-size: clamp(1.7rem, 2.8vw, 2.2rem);
+      margin-bottom: 10px;
+    }
+    .coverage-top p {
+      color: #d4d4d8;
+      font-size: 0.96rem;
+      max-width: 580px;
+    }
+
+    .coverage-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .cov-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #ffffff;
+      background: rgba(9, 9, 11, 0.75);
+      border: 1px solid #3f3f46;
+      padding: 6px 12px;
+      border-radius: 99px;
+      backdrop-filter: blur(8px);
+    }
+    .cov-chip-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .tiers-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .tier-card {
+      background: var(--bg-graphite);
+      border: 1px solid var(--border-dark);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+      transition: transform 180ms var(--ease), border-color 180ms ease;
+    }
+    .tier-card:hover {
+      transform: translateY(-3px);
+      border-color: #ef4444;
+    }
+    .tier-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border-dark);
+    }
+    .tier-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+    }
+    .tier-level {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #fca5a5;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .tier-card h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .tier-list {
+      list-style: none;
+      margin: 0 0 20px;
+      padding: 0;
+      display: grid;
+      gap: 9px;
+      flex: 1;
+    }
+    .tier-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: #d4d4d8;
+    }
+    .tier-list svg {
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .coverage-footer-note {
+      margin-top: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding: 14px 18px;
+      background: rgba(9, 9, 11, 0.72);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      backdrop-filter: blur(8px);
+      font-size: 0.86rem;
+      color: #e4e4e7;
+    }
+
+    /* ================= SOBRE SYB CONSULTORES ================= */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.12fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .about-pillars {
+      display: grid;
+      gap: 12px;
+      margin: 22px 0 24px;
+    }
+    .pillar-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 16px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+    .pillar-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background: var(--accent);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .pillar-item strong {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--text-black);
+      margin-bottom: 2px;
+    }
+    .pillar-item span {
+      font-size: 0.82rem;
+      color: var(--text-gray);
+      line-height: 1.45;
+    }
+
+    .triptych-wrap {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      background: var(--bg-black);
+    }
+    .triptych {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3px;
+      background: #ffffff;
+    }
+    .triptych-panel {
+      position: relative;
+      overflow: hidden;
+      height: 340px;
+    }
+    .triptych-panel img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 500ms var(--ease);
+    }
+    .triptych-panel:hover img { transform: scale(1.05); }
+    .triptych-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 26px 12px 12px;
+      background: linear-gradient(180deg, transparent 0%, rgba(9, 9, 11, 0.92) 78%);
+      color: #ffffff;
+    }
+    .triptych-caption strong { display: block; font-size: 0.82rem; font-weight: 700; }
+    .triptych-caption span { font-size: 0.72rem; color: #d4d4d8; }
+
+    /* ================= CTA BANNER (GRAFITO + BOTONES CONTRASTANTES) ================= */
+    .cta-banner {
+      background: var(--bg-graphite);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      padding: 32px 36px;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-sm);
+    }
+    .cta-banner h2 {
+      color: #ffffff;
+      font-size: clamp(1.35rem, 2.3vw, 1.75rem);
+      margin-bottom: 4px;
+    }
+    .cta-banner p {
+      color: #a1a1aa;
+      font-size: 0.9rem;
+    }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    /* ================= CONTACT ================= */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 36px;
+      align-items: start;
+    }
+    .contact-info-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 13px 16px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+    .contact-item-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background: var(--bg-black);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .contact-item small {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .contact-item strong { font-size: 0.9rem; }
+
+    .contact-form {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .field { margin-bottom: 14px; }
+    .field label {
+      display: block;
+      font-size: 0.81rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #d4d4d8;
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.88rem;
+      background: #ffffff;
+      color: var(--text-black);
+      transition: border-color 180ms ease, box-shadow 180ms ease;
+    }
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.16);
+    }
+    .field textarea { min-height: 96px; resize: vertical; }
+    .form-feedback {
+      display: none;
+      margin-top: 12px;
+      padding: 11px 14px;
+      border-radius: 8px;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+      font-size: 0.86rem;
+      font-weight: 500;
+    }
+    .form-feedback.visible { display: block; }
+
+    /* ================= FOOTER ================= */
+    .footer {
+      background: var(--bg-black);
+      color: #d4d4d8;
+      padding: 40px 0 24px;
+      border-top: 1px solid var(--border-dark);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr 1fr auto;
+      gap: 28px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid var(--border-dark);
+      align-items: start;
+    }
+    .footer .brand-main { color: #ffffff; }
+    .footer .brand-sub { color: #a1a1aa; }
+    .footer-col h4 {
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .footer-col ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 7px;
+      font-size: 0.82rem;
+      color: #a1a1aa;
+    }
+    .footer-col a:hover { color: #ffffff; }
+
+    .social-row { display: flex; gap: 10px; }
+    .social-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: #18181b;
+      border: 1px solid var(--border-dark);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      transition: background 180ms ease, border-color 180ms ease;
+    }
+    .social-btn:hover { background: var(--accent); border-color: var(--accent); }
+
+    .footer-bottom {
+      padding-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 0.78rem;
+      color: #a1a1aa;
+    }
+
+    /* ================= MODAL ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 9, 11, 0.72);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 200;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      max-width: 540px;
+      width: 100%;
+      padding: 26px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+    }
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      display: grid;
+      place-items: center;
+    }
+    .modal-meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 16px; }
+    .modal-chip {
+      font-size: 0.75rem;
+      font-weight: 600;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 99px;
+    }
+    .modal-list {
+      margin: 0 0 20px;
+      padding-left: 18px;
+      color: var(--text-gray);
+      font-size: 0.89rem;
+      display: grid;
+      gap: 6px;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 1080px) {
+      .hero-grid,
+      .services-layout,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-copy { padding-bottom: 16px; }
+      .hero-visual { justify-content: center; }
+      .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 780px) {
+      .nav-links, .nav-actions .btn-accent { display: none; }
+      .menu-toggle { display: inline-flex; }
+      .tiers-grid,
+      .form-row,
+      .footer-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: 1fr; }
+      .triptych { grid-template-columns: 1fr; }
+      .triptych-panel { height: 220px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand" aria-label="SYB Consultores Inicio">
+        <span class="brand-main">SYB</span>
+        <span class="brand-sub">CONSULTORES</span>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="#inicio" class="active">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#soporte">Cobertura</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contacto" class="btn btn-accent">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          Contáctanos
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#soporte">Cobertura TI</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="#contacto" class="btn btn-accent" style="width:100%;">Contáctanos</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-kicker">DESARROLLO &bull; TECNOLOGÍA &bull; SOPORTE</span>
+          <h1>SYB CONSULTORES</h1>
+          <p class="hero-subtitle">Soluciones tecnológicas integrales para tu negocio</p>
+          <p class="hero-desc">
+            Impulsamos tu operación con desarrollo de software a medida, automatización de procesos, mantenimiento de equipos de cómputo e infraestructura TI confiable.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#servicios" class="btn btn-accent">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              Conoce nuestros servicios
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <a href="#contacto" class="btn btn-outline">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              Contáctanos
+            </a>
+          </div>
+
+          <div class="hero-dev-bar" aria-label="Capacidades de ingeniería">
+            <span class="dev-chip">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              Git · CI/CD
+            </span>
+            <span class="dev-chip">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              APIs &amp; Cloud
+            </span>
+            <span class="dev-chip">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              PCs, Redes &amp; N1–N3
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Escenario técnico de fondo: PCs, portátil, líneas de datos -->
+          <svg class="hero-bg-devices" viewBox="0 0 560 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Líneas de flujo de datos conectando dispositivos -->
+            <path d="M52 130 H140 V190 H260" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5 5"/>
+            <path d="M490 120 H410 V195 H310" stroke="#FCA5A5" stroke-width="1.5" stroke-dasharray="5 5"/>
+            <path d="M90 310 H175 V260" stroke="#CBD5E1" stroke-width="1.5"/>
+            <circle cx="140" cy="130" r="4" fill="#DC2626"/>
+            <circle cx="410" cy="120" r="4" fill="#DC2626"/>
+            <circle cx="175" cy="310" r="4" fill="#09090B"/>
+
+            <!-- Silueta técnica de Portátil a la izquierda -->
+            <rect x="26" y="196" width="112" height="72" rx="5" fill="#F1F3F5" stroke="#CBD5E1" stroke-width="1.6"/>
+            <rect x="34" y="204" width="96" height="54" rx="2" fill="#FFFFFF" stroke="#D0D5DD"/>
+            <rect x="42" y="214" width="46" height="5" rx="2" fill="#DC2626" opacity="0.75"/>
+            <rect x="42" y="225" width="70" height="4" rx="2" fill="#94A3B8"/>
+            <rect x="42" y="234" width="54" height="4" rx="2" fill="#CBD5E1"/>
+            <path d="M16 268 H148 L142 277 H22 L16 268 Z" fill="#D0D5DD"/>
+
+            <!-- Silueta técnica de Monitor / Data Node a la derecha -->
+            <rect x="422" y="168" width="118" height="82" rx="5" fill="#F1F3F5" stroke="#CBD5E1" stroke-width="1.6"/>
+            <rect x="430" y="176" width="102" height="62" rx="2" fill="#FFFFFF" stroke="#D0D5DD"/>
+            <rect x="438" y="214" width="12" height="18" rx="1.5" fill="#CBD5E1"/>
+            <rect x="456" y="202" width="12" height="30" rx="1.5" fill="#FCA5A5"/>
+            <rect x="474" y="192" width="12" height="40" rx="1.5" fill="#DC2626"/>
+            <rect x="492" y="206" width="12" height="26" rx="1.5" fill="#09090B"/>
+            <rect x="510" y="186" width="12" height="46" rx="1.5" fill="#DC2626"/>
+            <rect x="468" y="250" width="26" height="12" fill="#D0D5DD"/>
+            <rect x="450" y="262" width="62" height="5" rx="2" fill="#94A3B8"/>
+          </svg>
+
+          <!-- Tarjetas flotantes dev/tech -->
+          <div class="hero-float-card hero-float-terminal">
+            <div class="t-head">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+              syb-ops // deploy
+            </div>
+            <div>$ git push origin main</div>
+            <div style="color:#10b981;">✓ API &amp; DB synced (18ms)</div>
+          </div>
+
+          <div class="hero-float-card hero-float-github">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#09090B"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            <span><strong>main</strong> · 0 issues</span>
+            <span class="gh-dot"></span>
+          </div>
+
+          <div class="hero-float-card hero-float-metrics">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2.2"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><line x1="6" y1="6.5" x2="6.01" y2="6.5"/><line x1="6" y1="17.5" x2="6.01" y2="17.5"/></svg>
+            <div>
+              <strong>Infraestructura &amp; PCs</strong>
+              <span>Soporte N1 · N2 · N3</span>
+            </div>
+          </div>
+
+          <img class="hero-team-img" src="assets/img/hero-team.jpg" alt="Equipo SYB Consultores frente a estaciones de desarrollo y servidores" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TECH CAROUSEL ================= -->
+    <section class="tech-marquee-section" aria-label="Tecnologías y lenguajes con los que trabajamos">
+      <div class="tech-marquee-label">Lenguajes y tecnologías con las que trabajamos</div>
+      <div class="marquee-viewport" id="marqueeViewport">
+        <div class="marquee-track" id="marqueeTrack">
+          <div class="marquee-item">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="2.6" fill="#0EA5E9"/><ellipse cx="16" cy="16" rx="13" ry="5" stroke="#0EA5E9" stroke-width="1.7"/><ellipse cx="16" cy="16" rx="13" ry="5" transform="rotate(60 16 16)" stroke="#0EA5E9" stroke-width="1.7"/><ellipse cx="16" cy="16" rx="13" ry="5" transform="rotate(120 16 16)" stroke="#0EA5E9" stroke-width="1.7"/></svg>
+            React
+          </div>
+          <div class="marquee-item">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="13" fill="#09090B"/><path d="M11 22V10L22 24" stroke="#FFF" stroke-width="2" stroke-linecap="round"/><path d="M21 10V18" stroke="#FFF" stroke-width="2" stroke-linecap="round"/></svg>
+            Next.js
+          </div>
+          <div class="marquee-item">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none"><path d="M16 4L27 10.3V22.7L16 29L5 22.7V10.3L16 4Z" fill="#ECFDF5" stroke="#16A34A" stroke-width="1.8"/><text x="16" y="19" text-anchor="middle" fill="#15803D" font-size="8" font-weight="800">JS</text></svg>
+            Node.js
+          </div>
+          <div class="marquee-item">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none"><path d="M16 4C11 4 11 7.5 11 7.5V11H16V12.5H9C6 12.5 4.5 14.5 4.5 18C4.5 21.5 6 23.5 9 23.5H11V20.5C11 18 13 16 15.5 16H20.5C22.2 16 23.5 14.7 23.5 13V7.5C23.5 5 21 4 16 4Z" fill="#3776AB"/><path d="M16 28C21 28 21 24.5 21 24.5V21H16V19.5H23C26 19.5 27.5 17.5 27.5 14C27.5 10.5 26 8.5 23 8.5H21V11.5C21 14 19 16 16.5 16H11.5C9.8 16 8.5 17.3 8.5 19V24.5C8.5 27 11 28 16 28Z" fill="#FFD43B"/></svg>
+            Python
+          </div>
+          <div class="marquee-item">
+            <svg width="28" height="22" viewBox="0 0 36 28" fill="none"><ellipse cx="18" cy="14" rx="16" ry="10" fill="#777BB4"/><text x="18" y="17.5" text-anchor="middle" fill="#FFF" font-size="10" font-weight="800" font-style="italic">php</text></svg>
+            PHP
+          </div>
+          <div class="marquee-item">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none"><path d="M6 9L12 5.5L18 9V16L12 19.5L6 16V9Z" stroke="#EF4444" stroke-width="1.8" stroke-linejoin="round"/><path d="M18 13L23 10L27 12.5V18L22 21L18 18.5" stroke="#EF4444" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            Laravel
+          </div>
+          <div class="marquee-item">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none"><path d="M8 21C10 12 16 7 23 8C26 8.5 28 11 27 14C25.5 12 23 11 20 12C17 13 15 16 14 21" stroke="#00758F" stroke-width="2.2" stroke-linecap="round"/></svg>
+            MySQL
+          </div>
+          <div class="marquee-item">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none"><rect x="7" y="13" width="4" height="4" fill="#0EA5E9"/><rect x="12" y="13" width="4" height="4" fill="#0EA5E9"/><rect x="17" y="13" width="4" height="4" fill="#0EA5E9"/><rect x="12" y="8" width="4" height="4" fill="#0EA5E9"/><path d="M4 18.5H27C27 23 22.5 26 16 26C9.5 26 4.5 23 4 18.5Z" fill="#0284C7"/></svg>
+            Docker
+          </div>
+          <div class="marquee-item">
+            <svg width="28" height="22" viewBox="0 0 36 28" fill="none"><text x="18" y="16" text-anchor="middle" fill="#09090B" font-size="12" font-weight="800">aws</text><path d="M6 20C12 24 24 24 30 19.5" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/></svg>
+            AWS
+          </div>
+          <div class="marquee-item">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none"><ellipse cx="16" cy="9" rx="9" ry="3.5" fill="#DC2626"/><path d="M7 9V16C7 18 11 19.5 16 19.5C21 19.5 25 18 25 16V9" fill="#EF4444"/><ellipse cx="16" cy="9" rx="9" ry="3.5" fill="#F87171"/></svg>
+            SQL Server
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICIOS ================= -->
+    <section id="servicios" class="section">
+      <div class="container services-layout">
+        <div class="reveal">
+          <span class="section-kicker">Capacidades</span>
+          <h2 class="section-title">Nuestros Servicios</h2>
+          <p class="section-desc">
+            Desde desarrollo de software y automatizaciones hasta mantenimiento de equipos de cómputo, formateos, reparaciones e infraestructura TI.
+          </p>
+        </div>
+
+        <div class="services-grid reveal" id="servicesGrid">
+          <button type="button" class="service-card active" data-title="Desarrollo Web" data-detail="Portales corporativos, aplicaciones web SPA/SSR y paneles administrativos rápidos y seguros.">
+            <span class="service-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+            <h3>Desarrollo Web</h3>
+          </button>
+
+          <button type="button" class="service-card" data-title="Aplicaciones Móviles" data-detail="Apps iOS y Android conectadas a tus sistemas internos con experiencia fluida y uso offline.">
+            <span class="service-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span>
+            <h3>Aplicaciones Móviles</h3>
+          </button>
+
+          <button type="button" class="service-card" data-title="Software a Medida" data-detail="CRMs, ERPs ligeros, control de inventario y flujos diseñados alrededor de tu negocio.">
+            <span class="service-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/></svg></span>
+            <h3>Software a Medida</h3>
+          </button>
+
+          <button type="button" class="service-card" data-title="Soluciones en la Nube" data-detail="Arquitecturas en AWS, contenedores Docker, CI/CD, copias automáticas y alta disponibilidad.">
+            <span class="service-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span>
+            <h3>Soluciones en la Nube</h3>
+          </button>
+
+          <button type="button" class="service-card" data-title="Redes y Servidores" data-detail="Configuración de servidores físicos/virtuales, VPN seguras, VLANs, routers y cableado.">
+            <span class="service-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><path d="M10.5 7.5 6.5 16.5m7-9 4 9"/></svg></span>
+            <h3>Redes y Servidores</h3>
+          </button>
+
+          <button type="button" class="service-card" data-title="Soporte y Helpdesk" data-detail="Mesa de ayuda en Niveles 1, 2 y 3 con tiempos de respuesta definidos y atención presencial o remota.">
+            <span class="service-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg></span>
+            <h3>Soporte y Helpdesk</h3>
+          </button>
+
+          <button type="button" class="service-card" data-title="Mantenimiento y Formateo" data-detail="Formateo limpio, instalación de Windows/Linux, drivers, respaldo de archivos, limpieza física y optimización de PCs y laptops.">
+            <span class="service-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span>
+            <h3>Mantenimiento y Formateo</h3>
+          </button>
+
+          <button type="button" class="service-card" data-title="Reparación de Equipos" data-detail="Diagnóstico y arreglo de fallas en computadores y portátiles: cambio de SSD, ampliación de RAM, pantallas, baterías y pasta térmica.">
+            <span class="service-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+            <h3>Reparación de Equipos</h3>
+          </button>
+
+          <button type="button" class="service-card" data-title="Alistamiento de Hardware" data-detail="Asesoría en compra de equipos, ensamblaje de estaciones de trabajo, configuración de impresoras y puesta a punto corporativa.">
+            <span class="service-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3m6-3v3M9 20v3m6-3v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></span>
+            <h3>Alistamiento de Hardware</h3>
+          </button>
+
+          <div class="service-detail-bar" id="serviceDetailBar" aria-live="polite">
+            <div>
+              <strong id="serviceDetailTitle">Desarrollo Web:</strong>
+              <span id="serviceDetailText">Portales corporativos, aplicaciones web SPA/SSR y paneles administrativos rápidos y seguros.</span>
+            </div>
+            <a href="#contacto" class="btn btn-accent" style="padding:7px 14px; font-size:0.8rem;">Solicitar alcance →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CASOS DE EXITO ================= -->
+    <section id="proyectos" class="section section-soft">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker">Resultados reales</span>
+            <h2 class="section-title">Casos de éxito</h2>
+          </div>
+
+          <div class="projects-carousel-controls">
+            <div class="filter-pills" role="group" aria-label="Filtrar proyectos">
+              <button type="button" class="filter-btn active" data-filter="all">Todos</button>
+              <button type="button" class="filter-btn" data-filter="web">Web</button>
+              <button type="button" class="filter-btn" data-filter="mobile">App Móvil</button>
+            </div>
+            <div class="carousel-nav-btns" aria-label="Controles del carrusel de proyectos">
+              <button type="button" class="carousel-btn" id="projPrev" aria-label="Proyectos anteriores">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button type="button" class="carousel-btn" id="projNext" aria-label="Siguientes proyectos">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-carousel-viewport" id="projectsViewport">
+          <div class="projects-grid" id="projectsGrid">
+            <!-- Caso 1: Portal Web Venta de Vehículos -->
+            <article class="project-card reveal" data-category="web">
+              <div class="project-thumb">
+                <span class="project-status-pill live">En Producción</span>
+                <img src="assets/img/proyecto-catalogo.jpg" alt="Interfaz portal web y catálogo de vehículos estilo Ford Colombia" />
+              </div>
+            <div class="project-body">
+              <div>
+                <span class="project-tag">Web · Venta de Vehículos</span>
+                <h3>Portal Web y Catálogo de Vehículos</h3>
+                <p class="project-desc">
+                  Plataforma comercial y catálogo digital para venta de vehículos 0 km y usados, con fichas técnicas, filtros y captación de clientes.
+                </p>
+                <div class="project-metrics">
+                  <div>
+                    <div class="pm-val"><span class="count-up" data-target="4" data-suffix="+">4+</span></div>
+                    <div class="pm-lbl">líneas y marcas</div>
+                  </div>
+                  <div>
+                    <div class="pm-val">0.8s</div>
+                    <div class="pm-lbl">carga inicial</div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-black open-project" data-project="catalogo" style="padding:7px 13px; font-size:0.78rem;">Ver proyecto →</button>
+                <a href="https://automarcol.com/" target="_blank" rel="noopener noreferrer" class="project-ext">Visitar sitio ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Caso 2: CRM Empresarial Privado -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-thumb">
+              <span class="project-status-pill">Sistema Privado</span>
+              <img src="assets/img/proyecto-crm.jpg" alt="CRM Empresarial Privado" style="object-position: center center;" />
+            </div>
+            <div class="project-body">
+              <div>
+                <span class="project-tag">Web · Sistema Privado</span>
+                <h3>CRM Empresarial Privado</h3>
+                <p class="project-desc">
+                  Sistema interno privado para gestión de clientes, prospectos, cotizaciones, seguimiento comercial y órdenes de servicio.
+                </p>
+                <div class="project-metrics">
+                  <div>
+                    <div class="pm-val">Uso Interno</div>
+                    <div class="pm-lbl">acceso privado</div>
+                  </div>
+                  <div>
+                    <div class="pm-val">100%</div>
+                    <div class="pm-lbl">trazabilidad</div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-black open-project" data-project="crm" style="padding:7px 13px; font-size:0.78rem;">Ver proyecto →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Caso 3: Gestor de Obras de Construcción (Privado) -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-thumb">
+              <span class="project-status-pill">Sistema Privado</span>
+              <img src="assets/img/proyecto-construccion.jpg" alt="Interfaz UI Gestor de Obras de Construcción y Capital Humano" />
+            </div>
+            <div class="project-body">
+              <div>
+                <span class="project-tag">Web · Sistema Privado</span>
+                <h3>Gestor de Obras y Capital Humano</h3>
+                <p class="project-desc">
+                  Plataforma privada para control de obras de construcción, gestión de personal en campo y montaje de evidencias fotográficas de avance.
+                </p>
+                <div class="project-metrics">
+                  <div>
+                    <div class="pm-val">Obras + RRHH</div>
+                    <div class="pm-lbl">control integral</div>
+                  </div>
+                  <div>
+                    <div class="pm-val">Evidencias</div>
+                    <div class="pm-lbl">registro en campo</div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-black open-project" data-project="construccion" style="padding:7px 13px; font-size:0.78rem;">Ver proyecto →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Caso 4: Gestor Médico (Privado) -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-thumb">
+              <span class="project-status-pill">Sistema Privado</span>
+              <img src="assets/img/proyecto-medico.jpg" alt="Interfaz UI Gestor Médico de Consultas, Resultados e Historial Clínico" />
+            </div>
+            <div class="project-body">
+              <div>
+                <span class="project-tag">Web · Sistema Privado</span>
+                <h3>Gestor Médico e Historial Clínico</h3>
+                <p class="project-desc">
+                  Sistema privado para administración de consultas médicas, carga de resultados de laboratorio e historial clínico completo de pacientes.
+                </p>
+                <div class="project-metrics">
+                  <div>
+                    <div class="pm-val">Consultas</div>
+                    <div class="pm-lbl">agenda y control</div>
+                  </div>
+                  <div>
+                    <div class="pm-val">Historial</div>
+                    <div class="pm-lbl">resultados médicos</div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-black open-project" data-project="medico" style="padding:7px 13px; font-size:0.78rem;">Ver proyecto →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Caso 4: CheckPlus -->
+          <article class="project-card reveal" data-category="mobile">
+            <div class="project-thumb">
+              <div class="browser-preview">
+                <div class="browser-bar">
+                  <div class="browser-dots"><span></span><span></span><span></span></div>
+                  <span>Google Play · com.checkplus.checkplus</span>
+                </div>
+                <div class="browser-stage" style="display:grid; grid-template-columns: 1fr 1fr; gap: 4px; background:#171923;">
+                  <img class="stage-photo" src="assets/img/checkplus-screen-1.png" alt="CheckPlus inicio de sesión y eficiencia operativa" style="object-position: center 65%;" />
+                  <img class="stage-photo" src="assets/img/checkplus-screen-2.png" alt="CheckPlus gestión de procesos en Google Play" style="object-position: center 65%;" />
+                  <div class="browser-brand-badge" style="display:flex; align-items:center; gap:7px; padding:4px 9px;">
+                    <img src="assets/img/checkplus-logo.png" alt="Logo CheckPlus" style="height:20px; width:20px; border-radius:4px;" />
+                    <span style="font-family:'Plus Jakarta Sans',sans-serif; font-weight:800; font-size:0.75rem; color:#09090b;">CheckPlus</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div>
+                <span class="project-tag">App Móvil · Soporte &amp; Desarrollo</span>
+                <h3>CheckPlus — Gestión de Procesos</h3>
+                <p class="project-desc">
+                  Soporte técnico continuo, desarrollo de nuevas funcionalidades, mantenimiento evolutivo y atención al cliente para la app publicada en Google Play.
+                </p>
+                <div class="project-metrics">
+                  <div>
+                    <div class="pm-val">Google Play</div>
+                    <div class="pm-lbl">app en producción</div>
+                  </div>
+                  <div>
+                    <div class="pm-val">Soporte + Dev</div>
+                    <div class="pm-lbl">atención al cliente</div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-black open-project" data-project="checkplus" style="padding:7px 13px; font-size:0.78rem;">Ver proyecto →</button>
+                <a href="https://play.google.com/store/apps/details?id=com.checkplus.checkplus" target="_blank" rel="noopener noreferrer" class="project-ext">Ver en Google Play ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Caso 3: App Finanzas -->
+          <article class="project-card reveal" data-category="mobile">
+            <div class="project-thumb">
+              <img src="assets/img/proyecto-finanzas.jpg" alt="App de Finanzas Personales" />
+            </div>
+            <div class="project-body">
+              <div>
+                <span class="project-tag">App Móvil</span>
+                <h3>App de Finanzas Personales</h3>
+                <p class="project-desc">
+                  Aplicación móvil para control de ingresos, gastos por categoría, presupuestos y metas de ahorro en la nube.
+                </p>
+                <div class="project-metrics">
+                  <div>
+                    <div class="pm-val"><span class="count-up" data-target="-45" data-suffix="%">-45%</span></div>
+                    <div class="pm-lbl">tiempo registro</div>
+                  </div>
+                  <div>
+                    <div class="pm-val"><span class="count-up" data-target="3" data-suffix="x">3x</span></div>
+                    <div class="pm-lbl">retención</div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-black open-project" data-project="finanzas" style="padding:7px 13px; font-size:0.78rem;">Ver proyecto →</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        </div>
+
+        <!-- CARROUSEL DE MARCAS TRABAJADAS -->
+        <div class="brands-marquee-wrap reveal">
+          <div class="brands-label">Marcas automotrices y comerciales con las que hemos trabajado</div>
+          <div class="marquee-viewport" id="brandsViewport">
+            <div class="marquee-track" id="brandsTrack">
+              <!-- FORD -->
+              <div class="brand-logo-card" title="Ford">
+                <img src="assets/img/logo-ford.png" alt="Ford" style="height:36px; width:auto; object-fit:contain;" />
+              </div>
+
+              <!-- FOTON -->
+              <div class="brand-logo-card" title="Foton">
+                <img src="assets/img/logo-foton.png" alt="Foton" style="height:32px; width:auto; object-fit:contain;" />
+                <span style="font-family:'Plus Jakarta Sans',sans-serif; font-weight:800; letter-spacing:0.12em; font-size:0.95rem; color:#09090b;">FOTON</span>
+              </div>
+
+              <!-- LOVOL -->
+              <div class="brand-logo-card" title="Lovol">
+                <img src="assets/img/logo-lovol.png" alt="Lovol" style="height:24px; width:auto; object-fit:contain;" />
+              </div>
+
+              <!-- FAW BESTUNE -->
+              <div class="brand-logo-card" title="FAW Bestune">
+                <img src="assets/img/logo-bestune.png" alt="FAW Bestune" style="height:30px; width:auto; object-fit:contain;" />
+              </div>
+
+              <!-- DONGFENG -->
+              <div class="brand-logo-card" title="Dongfeng">
+                <img src="assets/img/logo-dongfeng.png" alt="Dongfeng" style="height:26px; width:auto; object-fit:contain;" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COBERTURA TI & AUTOMATIZACION (ANIMACION N8N VISIBLE DE FONDO) ================= -->
+    <section id="soporte" class="coverage-section">
+      <canvas id="workflowCanvas" class="coverage-bg-canvas" aria-hidden="true"></canvas>
+      <div class="coverage-vignette" aria-hidden="true"></div>
+
+      <div class="container coverage-inner">
+        <div class="coverage-top">
+          <div>
+            <span class="section-kicker" style="color:#f87171;">Cobertura Técnica &amp; Automatización</span>
+            <h2>Soporte estructurado en Niveles 1, 2 y 3</h2>
+            <p>
+              Operamos tus sistemas con flujos automatizados, monitoreo continuo y atención escalonada según la complejidad técnica de cada requerimiento.
+            </p>
+          </div>
+
+          <div class="coverage-pills">
+            <span class="cov-chip"><span class="cov-chip-dot"></span> APIs &amp; Webhooks</span>
+            <span class="cov-chip"><span class="cov-chip-dot" style="background:#10b981;"></span> Monitoreo &amp; Backups</span>
+            <span class="cov-chip"><span class="cov-chip-dot" style="background:#f87171;"></span> Remoto y Presencial</span>
+          </div>
+        </div>
+
+        <div class="tiers-grid">
+          <article class="tier-card">
+            <div class="tier-head">
+              <div>
+                <div class="tier-level">Nivel 1 — Helpdesk</div>
+                <h3>Soporte Básico</h3>
+              </div>
+              <span class="tier-num">01</span>
+            </div>
+            <ul class="tier-list">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Atención remota</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Resolución de incidencias</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Orientación al usuario</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Registro y escalamiento</li>
+            </ul>
+            <button type="button" class="btn btn-ghost-white select-tier" data-tier="Soporte Tipo 1 – Básico (Nivel 1)" style="width:100%;">Consultar Nivel 1 →</button>
+          </article>
+
+          <article class="tier-card">
+            <div class="tier-head">
+              <div>
+                <div class="tier-level">Nivel 2 — Especializado</div>
+                <h3>Soporte Especializado</h3>
+              </div>
+              <span class="tier-num">02</span>
+            </div>
+            <ul class="tier-list">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Formateo e instalación de sistemas</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Mantenimiento de equipos y reparaciones</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Redes e impresoras</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Instalación de hardware</li>
+            </ul>
+            <button type="button" class="btn btn-accent select-tier" data-tier="Soporte Tipo 2 – Intermedio (Nivel 2)" style="width:100%;">Consultar Nivel 2 →</button>
+          </article>
+
+          <article class="tier-card">
+            <div class="tier-head">
+              <div>
+                <div class="tier-level">Nivel 3 — Ingeniería</div>
+                <h3>Ingeniería TI</h3>
+              </div>
+              <span class="tier-num">03</span>
+            </div>
+            <ul class="tier-list">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Administración de servidores</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Bases de datos e infraestructura</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Respaldos automatizados</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Monitoreo y soporte avanzado</li>
+            </ul>
+            <button type="button" class="btn btn-ghost-white select-tier" data-tier="Soporte Tipo 3 – Avanzado (Nivel 3)" style="width:100%;">Consultar Nivel 3 →</button>
+          </article>
+        </div>
+
+        <div class="coverage-footer-note">
+          <span>¿Necesitas integrar sistemas o automatizar reportes y alertas en tiempo real?</span>
+          <a href="#contacto" class="btn btn-accent" style="padding:8px 16px; font-size:0.82rem;">Solicitar diagnóstico técnico →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE SYB CONSULTORES ================= -->
+    <section id="nosotros" class="section">
+      <div class="container about-grid">
+        <div class="reveal">
+          <span class="section-kicker">Sobre SYB Consultores</span>
+          <h2 class="section-title">Tecnología que resuelve, trato directo y ejecución real</h2>
+          <p class="section-desc">
+            Unimos desarrollo de software a medida, mantenimiento de equipos e infraestructura TI bajo un mismo techo. Trabajas directo con el equipo técnico que diseña, implementa y respalda tu operación.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div>
+                <strong>Software limpio y escalable</strong>
+                <span>Arquitecturas modernas listas para crecer con tu negocio e integrarse con cualquier API.</span>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/></svg>
+              </div>
+              <div>
+                <strong>Equipos, servidores y redes al día</strong>
+                <span>Mantenimiento preventivo, reparaciones, formateos e infraestructura documentada sin improvisaciones.</span>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <strong>Acompañamiento de principio a fin</strong>
+                <span>Desde el diagnóstico inicial hasta la puesta en marcha y soporte continuo.</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contacto" class="btn btn-black">Hablar con SYB →</a>
+        </div>
+
+        <div class="triptych-wrap reveal">
+          <div class="triptych">
+            <div class="triptych-panel">
+              <img src="assets/img/trabajo-1.jpg" alt="Desarrollo de software SYB" />
+              <div class="triptych-caption">
+                <strong>Desarrollo</strong>
+                <span>Web, móvil y APIs</span>
+              </div>
+            </div>
+            <div class="triptych-panel">
+              <img src="assets/img/trabajo-2.jpg" alt="Servidores e infraestructura SYB" />
+              <div class="triptych-caption">
+                <strong>Infraestructura</strong>
+                <span>Servidores y redes</span>
+              </div>
+            </div>
+            <div class="triptych-panel">
+              <img src="assets/img/trabajo-3.jpg" alt="Soporte técnico y mantenimiento SYB" />
+              <div class="triptych-caption">
+                <strong>Soporte &amp; Equipos</strong>
+                <span>Mantenimiento N1–N3</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA BANNER ================= -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>¿Tienes un proyecto o requerimiento técnico en mente?</h2>
+            <p>Cuéntanos qué necesitas y te respondemos con una propuesta clara.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="#contacto" class="btn btn-accent">Agendar llamada →</a>
+            <a href="#contacto" class="btn btn-ghost-white">Escribir por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section id="contacto" class="section section-soft">
+      <div class="container contact-grid">
+        <div>
+          <span class="section-kicker">Contacto Directo</span>
+          <h2 class="section-title">Cuéntanos qué necesitas resolver</h2>
+          <p class="section-desc">
+            Escríbenos para cotizar un desarrollo a medida, mantenimiento o reparación de equipos, automatización o soporte técnico.
+          </p>
+
+          <div class="contact-info-list">
+            <div class="contact-item">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <small>Correo corporativo</small>
+                <strong>contacto@sybconsultores.com</strong>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <small>Atención comercial y soporte</small>
+                <strong>+57 300 000 0000 (Remoto y Presencial)</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Nombre completo *</label>
+              <input type="text" id="name" name="name" placeholder="Ej. Carlos Mendoza" required />
+            </div>
+            <div class="field">
+              <label for="company">Empresa</label>
+              <input type="text" id="company" name="company" placeholder="Ej. Comercializadora XYZ" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="email">Correo electrónico *</label>
+              <input type="email" id="email" name="email" placeholder="nombre@empresa.com" required />
+            </div>
+            <div class="field">
+              <label for="service">Servicio / Área *</label>
+              <select id="service" name="service" required>
+                <option value="">Selecciona una opción</option>
+                <option value="Desarrollo Web / Software a Medida">Desarrollo Web / Software a Medida</option>
+                <option value="Aplicación Móvil">Aplicación Móvil</option>
+                <option value="Automatizaciones e Integraciones">Automatizaciones e Integraciones</option>
+                <option value="Mantenimiento de Equipos, Formateos y Reparaciones">Mantenimiento de Equipos, Formateos y Reparaciones</option>
+                <option value="Soporte Tipo 1 – Básico (Nivel 1)">Soporte Básico (Nivel 1)</option>
+                <option value="Soporte Tipo 2 – Intermedio (Nivel 2)">Soporte Intermedio (Nivel 2)</option>
+                <option value="Soporte Tipo 3 – Avanzado (Nivel 3)">Soporte Avanzado (Nivel 3)</option>
+                <option value="Redes, Hardware o Infraestructura">Redes, Hardware o Infraestructura</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Detalles del proyecto o requerimiento *</label>
+            <textarea id="message" name="message" placeholder="Describe brevemente tu necesidad..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-accent" style="width:100%;">
+            Enviar solicitud →
+          </button>
+
+          <div class="form-feedback" id="formFeedback" role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#inicio" class="brand">
+            <span class="brand-main">SYB</span>
+            <span class="brand-sub">CONSULTORES</span>
+          </a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="#servicios">Desarrollo Web y Móvil</a></li>
+            <li><a href="#servicios">Mantenimiento y Formateos</a></li>
+            <li><a href="#soporte">Soporte Técnico N1 · N2 · N3</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Enlaces</h4>
+          <ul>
+            <li><a href="#proyectos">Casos de éxito</a></li>
+            <li><a href="#nosotros">Sobre nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li>+57 300 000 0000</li>
+            <li>contacto@sybconsultores.com</li>
+          </ul>
+        </div>
+
+        <div class="social-row">
+          <a href="#contacto" class="social-btn" aria-label="GitHub">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          </a>
+          <a href="#contacto" class="social-btn" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.64h.05c.53-1 1.82-2.06 3.75-2.06 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.6c0-1.34-.02-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21h-4V9Z"/></svg>
+          </a>
+          <a href="#contacto" class="social-btn" aria-label="Correo">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 SYB Consultores. Todos los derechos reservados.</span>
+        <span>Innovación, desarrollo y soporte tecnológico a tu alcance.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= PROJECT DETAIL MODAL ================= -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button type="button" class="modal-close" id="closeModal" aria-label="Cerrar ventana">✕</button>
+      <span class="project-tag" id="modalTag">Web</span>
+      <h3 id="modalTitle" style="font-size:1.35rem; margin-bottom:8px;"></h3>
+      <p id="modalDesc" style="color:var(--text-gray); font-size:0.91rem;"></p>
+      <div class="modal-meta" id="modalTech"></div>
+      <ul class="modal-list" id="modalHighlights"></ul>
+      <a href="#contacto" class="btn btn-accent" id="modalCta" style="width:100%;">Quiero una solución similar →</a>
+    </div>
+  </div>
+
+  <script>
+    // 1. Carruseles animados por JS (Tecnologías y Marcas)
+    function startMarquee(viewportId, trackId, speed) {
+      const viewport = document.getElementById(viewportId);
+      const track = document.getElementById(trackId);
+      if (!viewport || !track) return;
+
+      const originalItems = Array.from(track.children);
+      originalItems.forEach(item => track.appendChild(item.cloneNode(true)));
+      originalItems.forEach(item => track.appendChild(item.cloneNode(true)));
+
+      let offset = 0;
+      let paused = false;
+
+      viewport.addEventListener('mouseenter', () => { paused = true; });
+      viewport.addEventListener('mouseleave', () => { paused = false; });
+
+      function tick() {
+        if (!paused) {
+          offset += speed;
+          const singleSetWidth = track.scrollWidth / 3;
+          if (singleSetWidth > 0 && offset >= singleSetWidth) {
+            offset -= singleSetWidth;
+          }
+          track.style.transform = `translate3d(-${offset}px, 0, 0)`;
+        }
+        requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }
+
+    startMarquee('marqueeViewport', 'marqueeTrack', 0.65);
+    startMarquee('brandsViewport', 'brandsTrack', 0.52);
+
+    // 2. Navbar scroll + mobile drawer
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 12);
+    }, { passive: true });
+
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = mobileDrawer.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+    mobileDrawer.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // 3. Contadores animados en Casos de éxito
+    function animateCounter(el) {
+      if (el.dataset.counted) return;
+      el.dataset.counted = 'true';
+      const target = parseFloat(el.dataset.target);
+      const decimals = parseInt(el.dataset.decimals || '0', 10);
+      const suffix = el.dataset.suffix || '';
+      const duration = 850;
+      const start = performance.now();
+      function step(now) {
+        const p = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = (target * eased).toFixed(decimals) + suffix;
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+
+    if ('IntersectionObserver' in window) {
+      const counterObserver = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.2 });
+      document.querySelectorAll('.count-up').forEach(el => counterObserver.observe(el));
+    }
+
+    // 4. Interactive services detail bar
+    const serviceCards = document.querySelectorAll('.service-card');
+    const detailTitle = document.getElementById('serviceDetailTitle');
+    const detailText = document.getElementById('serviceDetailText');
+    serviceCards.forEach(card => {
+      card.addEventListener('click', () => {
+        serviceCards.forEach(c => c.classList.remove('active'));
+        card.classList.add('active');
+        detailTitle.textContent = card.dataset.title + ':';
+        detailText.textContent = card.dataset.detail;
+      });
+    });
+
+    // 5. Fondo animado n8n en la sección de Cobertura (visible y con contraste limpio)
+    (function initWorkflowBg() {
+      const canvas = document.getElementById('workflowCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      const nodes = [
+        { rx: 0.08, ry: 0.28, title: 'Webhook / Evento', color: '#dc2626' },
+        { rx: 0.28, ry: 0.54, title: 'SYB Core API', color: '#ef4444' },
+        { rx: 0.52, ry: 0.26, title: 'Router Reglas', color: '#dc2626' },
+        { rx: 0.54, ry: 0.76, title: 'Cola Sync', color: '#f87171' },
+        { rx: 0.80, ry: 0.20, title: 'Base de Datos', color: '#ef4444' },
+        { rx: 0.84, ry: 0.52, title: 'Notificaciones', color: '#dc2626' },
+        { rx: 0.80, ry: 0.82, title: 'Cloud Backup', color: '#f87171' }
+      ];
+
+      const edges = [
+        [0, 1],
+        [1, 2],
+        [1, 3],
+        [2, 4],
+        [2, 5],
+        [3, 5],
+        [3, 6]
+      ];
+
+      let width = 1200;
+      let height = 560;
+      let dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const pulses = [];
+      const nodeGlow = new Array(nodes.length).fill(0);
+
+      function resize() {
+        const parent = canvas.parentElement;
+        width = parent.clientWidth > 100 ? parent.clientWidth : 1200;
+        height = parent.clientHeight > 100 ? parent.clientHeight : 560;
+        canvas.width = Math.round(width * dpr);
+        canvas.height = Math.round(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resize();
+      window.addEventListener('resize', resize);
+      if ('ResizeObserver' in window) new ResizeObserver(resize).observe(canvas.parentElement);
+
+      function roundedRectPath(x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.lineTo(x + w - r, y);
+        ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+        ctx.lineTo(x + w, y + h - r);
+        ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+        ctx.lineTo(x + r, y + h);
+        ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+        ctx.lineTo(x, y + r);
+        ctx.quadraticCurveTo(x, y, x + r, y);
+        ctx.closePath();
+      }
+
+      function bezierPoint(t, p0, p1, p2, p3) {
+        const u = 1 - t;
+        return {
+          x: u*u*u*p0.x + 3*u*u*t*p1.x + 3*u*t*t*p2.x + t*t*t*p3.x,
+          y: u*u*u*p0.y + 3*u*u*t*p1.y + 3*u*t*t*p2.y + t*t*t*p3.y
+        };
+      }
+
+      function spawnFlow() {
+        nodeGlow[0] = 24;
+        pulses.push({ edgeIndex: 0, t: 0, speed: 0.018, stage: 1 });
+      }
+      spawnFlow();
+
+      let frame = 0;
+      function render() {
+        frame++;
+        ctx.clearRect(0, 0, width, height);
+
+        // Dot grid tipo n8n
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.14)';
+        for (let gx = 18; gx < width; gx += 30) {
+          for (let gy = 18; gy < height; gy += 30) {
+            ctx.fillRect(gx, gy, 1.4, 1.4);
+          }
+        }
+
+        const cardW = Math.min(165, Math.max(105, width * 0.14));
+        const cardH = 54;
+
+        const boxes = nodes.map(n => {
+          const cx = width * n.rx;
+          const cy = height * n.ry;
+          return { x: cx - cardW / 2, y: cy - cardH / 2, w: cardW, h: cardH, cx, cy, node: n };
+        });
+
+        // Conexiones curvas
+        edges.forEach(([fromIdx, toIdx]) => {
+          const a = boxes[fromIdx];
+          const b = boxes[toIdx];
+          const p0 = { x: a.x + a.w, y: a.cy };
+          const p3 = { x: b.x, y: b.cy };
+          const dx = (p3.x - p0.x) * 0.5;
+          const p1 = { x: p0.x + dx, y: p0.y };
+          const p2 = { x: p3.x - dx, y: p3.y };
+
+          ctx.strokeStyle = 'rgba(148, 163, 184, 0.35)';
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(p0.x, p0.y);
+          ctx.bezierCurveTo(p1.x, p1.y, p2.x, p2.y, p3.x, p3.y);
+          ctx.stroke();
+
+          ctx.strokeStyle = 'rgba(220, 38, 38, 0.55)';
+          ctx.lineWidth = 1.6;
+          ctx.setLineDash([5, 9]);
+          ctx.lineDashOffset = -frame * 0.65;
+          ctx.beginPath();
+          ctx.moveTo(p0.x, p0.y);
+          ctx.bezierCurveTo(p1.x, p1.y, p2.x, p2.y, p3.x, p3.y);
+          ctx.stroke();
+          ctx.setLineDash([]);
+        });
+
+        if (frame % 95 === 0) spawnFlow();
+
+        // Pulsos de datos
+        for (let i = pulses.length - 1; i >= 0; i--) {
+          const p = pulses[i];
+          p.t += p.speed;
+          const [fromIdx, toIdx] = edges[p.edgeIndex];
+          const a = boxes[fromIdx];
+          const b = boxes[toIdx];
+          const p0 = { x: a.x + a.w, y: a.cy };
+          const p3 = { x: b.x, y: b.cy };
+          const dx = (p3.x - p0.x) * 0.5;
+          const p1 = { x: p0.x + dx, y: p0.y };
+          const p2 = { x: p3.x - dx, y: p3.y };
+
+          if (p.t >= 1) {
+            nodeGlow[toIdx] = 28;
+            if (p.stage === 1) {
+              pulses.push({ edgeIndex: 1, t: 0, speed: 0.018, stage: 2 });
+              pulses.push({ edgeIndex: 2, t: 0, speed: 0.018, stage: 3 });
+            } else if (p.stage === 2) {
+              pulses.push({ edgeIndex: 3, t: 0, speed: 0.018, stage: 4 });
+              pulses.push({ edgeIndex: 4, t: 0, speed: 0.018, stage: 4 });
+            } else if (p.stage === 3) {
+              pulses.push({ edgeIndex: 5, t: 0, speed: 0.018, stage: 4 });
+              pulses.push({ edgeIndex: 6, t: 0, speed: 0.018, stage: 4 });
+            }
+            pulses.splice(i, 1);
+            continue;
+          }
+
+          const pos = bezierPoint(p.t, p0, p1, p2, p3);
+          const color = b.node.color;
+
+          ctx.save();
+          ctx.shadowBlur = 16;
+          ctx.shadowColor = color;
+          ctx.fillStyle = color;
+          ctx.beginPath();
+          ctx.arc(pos.x, pos.y, 5, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = '#ffffff';
+          ctx.beginPath();
+          ctx.arc(pos.x, pos.y, 2.2, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+
+        // Nodos visibles tipo n8n
+        boxes.forEach((box, idx) => {
+          const n = box.node;
+          const glowing = nodeGlow[idx] > 0;
+          if (glowing) nodeGlow[idx]--;
+
+          ctx.save();
+          if (glowing) {
+            ctx.shadowBlur = 18;
+            ctx.shadowColor = n.color;
+          }
+          ctx.fillStyle = glowing ? '#18181b' : '#111115';
+          ctx.strokeStyle = glowing ? n.color : '#3f3f46';
+          ctx.lineWidth = glowing ? 2 : 1.3;
+          roundedRectPath(box.x, box.y, box.w, box.h, 9);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+
+          ctx.fillStyle = n.color;
+          roundedRectPath(box.x, box.y + 8, 4, box.h - 16, 2);
+          ctx.fill();
+
+          ctx.fillStyle = '#f4f4f5';
+          ctx.font = '600 11px "JetBrains Mono", monospace';
+          ctx.textAlign = 'left';
+          ctx.fillText(n.title, box.x + 12, box.y + 31);
+        });
+
+        requestAnimationFrame(render);
+      }
+      requestAnimationFrame(render);
+    })();
+
+    // 6. Project category filter + Horizontal Carousel Controls
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+    const projectsViewport = document.getElementById('projectsViewport');
+    const projPrevBtn = document.getElementById('projPrev');
+    const projNextBtn = document.getElementById('projNext');
+
+    function updateCarouselButtons() {
+      if (!projectsViewport || !projPrevBtn || !projNextBtn) return;
+      const maxScroll = projectsViewport.scrollWidth - projectsViewport.clientWidth;
+      projPrevBtn.disabled = projectsViewport.scrollLeft <= 4;
+      projNextBtn.disabled = maxScroll <= 4 || projectsViewport.scrollLeft >= maxScroll - 4;
+    }
+
+    if (projectsViewport && projPrevBtn && projNextBtn) {
+      projPrevBtn.addEventListener('click', () => {
+        const step = Math.max(320, projectsViewport.clientWidth * 0.7);
+        projectsViewport.scrollBy({ left: -step, behavior: 'smooth' });
+      });
+      projNextBtn.addEventListener('click', () => {
+        const step = Math.max(320, projectsViewport.clientWidth * 0.7);
+        projectsViewport.scrollBy({ left: step, behavior: 'smooth' });
+      });
+      projectsViewport.addEventListener('scroll', updateCarouselButtons, { passive: true });
+      window.addEventListener('resize', updateCarouselButtons);
+      setTimeout(updateCarouselButtons, 150);
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        projectCards.forEach(card => {
+          const match = filter === 'all' || card.dataset.category === filter;
+          card.classList.toggle('hidden', !match);
+        });
+        if (projectsViewport) {
+          projectsViewport.scrollTo({ left: 0, behavior: 'smooth' });
+          setTimeout(updateCarouselButtons, 200);
+        }
+      });
+    });
+
+    // 7. Project modal
+    const projectData = {
+      finanzas: {
+        tag: 'App Móvil',
+        title: 'App de Finanzas Personales',
+        desc: 'Aplicación móvil diseñada para registrar movimientos diarios, proyectar presupuestos y monitorear metas financieras con sincronización en la nube.',
+        tech: ['React Native', 'Node.js', 'MySQL', 'JWT Auth'],
+        highlights: [
+          'Registro de ingresos y gastos en menos de 5 segundos.',
+          'Gráficas mensuales por categoría y alertas de presupuesto.',
+          'Respaldo cifrado en la nube y exportación a CSV/PDF.'
+        ]
+      },
+      crm: {
+        tag: 'Plataforma Web · Sistema Privado',
+        title: 'CRM Empresarial Privado',
+        desc: 'Sistema privado desarrollado a medida para gestionar prospectos, inventario, ventas, historial de clientes y órdenes de servicio técnico.',
+        tech: ['Next.js', 'Laravel API', 'MySQL', 'Docker'],
+        highlights: [
+          'Embudo comercial privado con seguimiento de asesores y recordatorios.',
+          'Módulo de postventa y agenda de mantenimiento técnico.',
+          'Reportes ejecutivos de conversión y rendimiento por sede.'
+        ]
+      },
+      construccion: {
+        tag: 'Plataforma Web · Sistema Privado',
+        title: 'Gestor de Obras de Construcción y Capital Humano',
+        desc: 'Sistema privado para administrar proyectos de construcción, control de capital humano en obra, avances por etapa y montaje de evidencias fotográficas del proceso.',
+        tech: ['React / Next.js', 'PHP / Laravel', 'MySQL', 'Almacenamiento Cloud'],
+        highlights: [
+          'Control de avance físico por frentes y etapas de construcción.',
+          'Gestión de capital humano, cuadrillas, asistencia y especialidades.',
+          'Montaje de evidencias fotográficas en tiempo real desde campo.'
+        ]
+      },
+      medico: {
+        tag: 'Plataforma Web · Sistema Privado',
+        title: 'Gestor Médico de Consultas e Historial Clínico',
+        desc: 'Plataforma privada para gestión de consultas médicas, registro y consulta de resultados médicos y trazabilidad del historial clínico de cada paciente.',
+        tech: ['Web App Privada', 'Laravel / API REST', 'SQL / MySQL', 'Control de Accesos'],
+        highlights: [
+          'Agenda y registro estructurado de consultas médicas.',
+          'Carga y visualización segura de resultados médicos y exámenes.',
+          'Historial clínico centralizado por paciente con control de roles.'
+        ]
+      },
+      checkplus: {
+        tag: 'App Móvil · Soporte & Desarrollo',
+        title: 'CheckPlus — Gestión de Procesos',
+        desc: 'Participación en soporte técnico, desarrollo de funcionalidades, mantenimiento evolutivo y atención directa al cliente para la aplicación móvil publicada en Google Play (com.checkplus.checkplus).',
+        tech: ['Android / Google Play', 'Desarrollo Móvil', 'Soporte Técnico', 'Atención al Cliente'],
+        highlights: [
+          'Soporte técnico operativo y resolución de incidencias en producción.',
+          'Desarrollo de mejoras y nuevas funcionalidades sobre la aplicación.',
+          'Atención y acompañamiento directo al cliente final.'
+        ]
+      },
+      catalogo: {
+        tag: 'Web · Venta de Vehículos',
+        title: 'Portal Web y Catálogo Digital de Vehículos',
+        desc: 'Plataforma comercial y vitrina digital orientada a la venta de vehículos, con inventario actualizado, fichas técnicas claras y contacto directo con asesores.',
+        tech: ['Web Corporativa', 'Catálogo Digital', 'SEO Técnico', 'Optimización Mobile'],
+        highlights: [
+          'Vitrina digital multimarca para vehículos nuevos y usados.',
+          'Fichas técnicas claras, captura directa de leads y canales de atención.',
+          'Carga rápida optimizada para dispositivos móviles y buscadores.'
+        ]
+      }
+    };
+
+    const modal = document.getElementById('projectModal');
+    const closeModalBtn = document.getElementById('closeModal');
+    const modalTag = document.getElementById('modalTag');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalTech = document.getElementById('modalTech');
+    const modalHighlights = document.getElementById('modalHighlights');
+    const modalCta = document.getElementById('modalCta');
+
+    document.querySelectorAll('.open-project').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = projectData[btn.dataset.project];
+        if (!item) return;
+        modalTag.textContent = item.tag;
+        modalTitle.textContent = item.title;
+        modalDesc.textContent = item.desc;
+        modalTech.innerHTML = item.tech.map(t => `<span class="modal-chip">${t}</span>`).join('');
+        modalHighlights.innerHTML = item.highlights.map(h => `<li>${h}</li>`).join('');
+        modal.classList.add('open');
+      });
+    });
+
+    function closeProjectModal() { modal.classList.remove('open'); }
+    closeModalBtn.addEventListener('click', closeProjectModal);
+    modal.addEventListener('click', e => { if (e.target === modal) closeProjectModal(); });
+    modalCta.addEventListener('click', closeProjectModal);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeProjectModal(); });
+
+    // 8. Pre-select support tier in contact form
+    const serviceSelect = document.getElementById('service');
+    document.querySelectorAll('.select-tier').forEach(btn => {
+      btn.addEventListener('click', () => {
+        serviceSelect.value = btn.dataset.tier;
+        document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' });
+        setTimeout(() => document.getElementById('name').focus(), 450);
+      });
+    });
+
+    // 9. Contact form validation + confirmation
+    const contactForm = document.getElementById('contactForm');
+    const formFeedback = document.getElementById('formFeedback');
+    contactForm.addEventListener('submit', e => {
+      e.preventDefault();
+      if (!contactForm.checkValidity()) {
+        contactForm.reportValidity();
+        return;
+      }
+      const name = document.getElementById('name').value.trim();
+      const selected = serviceSelect.value;
+      formFeedback.textContent = `Gracias, ${name}. Tu solicitud sobre "${selected}" quedó registrada correctamente.`;
+      formFeedback.classList.add('visible');
+      contactForm.reset();
+    });
+
+    // 10. Active nav link on scroll
+    const navLinks = document.querySelectorAll('.nav-links a');
+    const sections = Array.from(navLinks).map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const spyObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-40% 0px -50% 0px' });
+    sections.forEach(sec => spyObserver.observe(sec));
+  </script>
+
+  <!-- Motion.dev Scroll & Presentation Animations -->
+  <script type="module">
+    import { animate, inView, scroll, stagger } from "https://cdn.jsdelivr.net/npm/motion@latest/+esm";
+
+    // Barra de progreso vinculada al scroll
+    const progressEl = document.getElementById("scrollProgress");
+    if (progressEl) {
+      scroll(animate(progressEl, { scaleX: [0, 1] }, { ease: "linear" }));
+    }
+
+    // Parallax sutil en el Hero
+    const heroSection = document.querySelector("#inicio");
+    const heroVisual = document.querySelector(".hero-visual");
+    if (heroSection && heroVisual) {
+      scroll(animate(heroVisual, { y: [0, 26] }), { target: heroSection, offset: ["start start", "end start"] });
+    }
+
+    // Entrada inicial tipo presentación del Hero
+    animate(".hero-copy > *", { opacity: [0, 1], y: [22, 0] }, { duration: 0.65, delay: stagger(0.08), ease: [0.22, 1, 0.36, 1] });
+    animate(".hero-team-img", { opacity: [0, 1], scale: [0.96, 1] }, { duration: 0.75, delay: 0.12, ease: [0.22, 1, 0.36, 1] });
+    animate(".hero-float-card", { opacity: [0, 1], y: [14, 0] }, { duration: 0.6, delay: stagger(0.12, { startDelay: 0.3 }), ease: [0.22, 1, 0.36, 1] });
+
+    // Animar cada div / bloque por separado al entrar en pantalla (inView)
+    function revealOnScroll(selector, keyframes, options = {}) {
+      const els = document.querySelectorAll(selector);
+      els.forEach((el, index) => {
+        el.style.opacity = "0";
+        inView(el, () => {
+          animate(el, keyframes, {
+            duration: options.duration ?? 0.65,
+            delay: (options.staggerStep ?? 0) * (index % (options.mod ?? 3)),
+            ease: [0.22, 1, 0.36, 1]
+          });
+        }, { amount: 0.12 });
+      });
+    }
+
+    // Servicios: texto izquierda + cascada de tarjetas
+    revealOnScroll("#servicios .services-layout > div:first-child", { opacity: [0, 1], x: [-28, 0] });
+    inView("#servicesGrid", (el) => {
+      animate(
+        el.querySelectorAll(".service-card, .service-detail-bar"),
+        { opacity: [0, 1], y: [20, 0], scale: [0.97, 1] },
+        { duration: 0.5, delay: stagger(0.05), ease: [0.22, 1, 0.36, 1] }
+      );
+    }, { amount: 0.12 });
+
+    // Casos de éxito + Marcas
+    revealOnScroll("#proyectos .section-header-row", { opacity: [0, 1], y: [20, 0] });
+    revealOnScroll("#proyectos .project-card", { opacity: [0, 1], y: [30, 0], scale: [0.97, 1] }, { staggerStep: 0.1, mod: 3 });
+    revealOnScroll(".brands-marquee-wrap", { opacity: [0, 1], y: [24, 0] });
+
+    // Cobertura & Soporte N1, N2, N3
+    revealOnScroll("#soporte .coverage-top", { opacity: [0, 1], y: [22, 0] });
+    revealOnScroll("#soporte .tier-card", { opacity: [0, 1], y: [28, 0], scale: [0.97, 1] }, { staggerStep: 0.1, mod: 3 });
+    revealOnScroll("#soporte .coverage-footer-note", { opacity: [0, 1], y: [18, 0] });
+
+    // Sobre SYB Consultores
+    revealOnScroll("#nosotros .about-grid > div:first-child", { opacity: [0, 1], x: [-26, 0] });
+    revealOnScroll("#nosotros .pillar-item", { opacity: [0, 1], x: [-18, 0] }, { staggerStep: 0.08, mod: 3 });
+    revealOnScroll("#nosotros .triptych-wrap", { opacity: [0, 1], x: [26, 0], scale: [0.98, 1] });
+
+    // CTA Banner y Contacto
+    revealOnScroll(".cta-banner", { opacity: [0, 1], y: [24, 0], scale: [0.98, 1] });
+    revealOnScroll("#contacto .contact-grid > div:first-child", { opacity: [0, 1], x: [-22, 0] });
+    revealOnScroll("#contacto .contact-form", { opacity: [0, 1], x: [22, 0] });
+  </script>
+</body>
+</html>
